@@ -1,0 +1,14 @@
+C:\Users\Josea\source\repos\act3\act3\bin\Debug\net8.0\act3.exe
+C:\Users\Josea\source\repos\act3\act3\bin\Debug\net8.0\act3.deps.json
+C:\Users\Josea\source\repos\act3\act3\bin\Debug\net8.0\act3.runtimeconfig.json
+C:\Users\Josea\source\repos\act3\act3\bin\Debug\net8.0\act3.dll
+C:\Users\Josea\source\repos\act3\act3\bin\Debug\net8.0\act3.pdb
+C:\Users\Josea\source\repos\act3\act3\obj\Debug\net8.0\act3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Josea\source\repos\act3\act3\obj\Debug\net8.0\act3.AssemblyInfoInputs.cache
+C:\Users\Josea\source\repos\act3\act3\obj\Debug\net8.0\act3.AssemblyInfo.cs
+C:\Users\Josea\source\repos\act3\act3\obj\Debug\net8.0\act3.csproj.CoreCompileInputs.cache
+C:\Users\Josea\source\repos\act3\act3\obj\Debug\net8.0\act3.dll
+C:\Users\Josea\source\repos\act3\act3\obj\Debug\net8.0\refint\act3.dll
+C:\Users\Josea\source\repos\act3\act3\obj\Debug\net8.0\act3.pdb
+C:\Users\Josea\source\repos\act3\act3\obj\Debug\net8.0\act3.genruntimeconfig.cache
+C:\Users\Josea\source\repos\act3\act3\obj\Debug\net8.0\ref\act3.dll
